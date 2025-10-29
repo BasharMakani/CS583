@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: b06eac234c0c04f498a3bb210975b711
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 669260654360198677
+    second: 32x32_24StaticGenericProjectiles(320_320)_0
+  - first:
+      213: 5466385693712539980
+    second: 32x32_24StaticGenericProjectiles(320_320)_1
+  - first:
+      213: 1565057585737173104
+    second: 32x32_24StaticGenericProjectiles(320_320)_2
+  - first:
+      213: -5852724616959745473
+    second: 32x32_24StaticGenericProjectiles(320_320)_3
+  - first:
+      213: -1225372874588296507
+    second: 32x32_24StaticGenericProjectiles(320_320)_4
+  - first:
+      213: -1381269317617351954
+    second: 32x32_24StaticGenericProjectiles(320_320)_5
+  - first:
+      213: -6995576700717268958
+    second: 32x32_24StaticGenericProjectiles(320_320)_6
+  - first:
+      213: 7231065337013428627
+    second: 32x32_24StaticGenericProjectiles(320_320)_7
+  - first:
+      213: 2421623293805878600
+    second: 32x32_24StaticGenericProjectiles(320_320)_8
+  - first:
+      213: 1589796252158598518
+    second: 32x32_24StaticGenericProjectiles(320_320)_9
+  - first:
+      213: 4223479977606465033
+    second: 32x32_24StaticGenericProjectiles(320_320)_10
+  - first:
+      213: 5401840765357415399
+    second: 32x32_24StaticGenericProjectiles(320_320)_11
+  - first:
+      213: 2990007901248612461
+    second: 32x32_24StaticGenericProjectiles(320_320)_12
+  - first:
+      213: 5787896283142046782
+    second: 32x32_24StaticGenericProjectiles(320_320)_13
+  - first:
+      213: -3902180335979260994
+    second: 32x32_24StaticGenericProjectiles(320_320)_14
+  - first:
+      213: -6362630533330881239
+    second: 32x32_24StaticGenericProjectiles(320_320)_15
+  - first:
+      213: 6706541214096828495
+    second: 32x32_24StaticGenericProjectiles(320_320)_16
+  - first:
+      213: 2443581024533281719
+    second: 32x32_24StaticGenericProjectiles(320_320)_17
+  - first:
+      213: -1502121457090517759
+    second: 32x32_24StaticGenericProjectiles(320_320)_18
+  - first:
+      213: 3745945062621457713
+    second: 32x32_24StaticGenericProjectiles(320_320)_19
+  - first:
+      213: -1734628320501459180
+    second: 32x32_24StaticGenericProjectiles(320_320)_20
+  - first:
+      213: 2039544562467605311
+    second: 32x32_24StaticGenericProjectiles(320_320)_21
+  - first:
+      213: 7064982629065023200
+    second: 32x32_24StaticGenericProjectiles(320_320)_22
+  - first:
+      213: -6254229704041952991
+    second: 32x32_24StaticGenericProjectiles(320_320)_23
+  - first:
+      213: 84900426041887483
+    second: 32x32_24StaticGenericProjectiles(320_320)_24
+  - first:
+      213: -7302804833521524612
+    second: 32x32_24StaticGenericProjectiles(320_320)_25
+  - first:
+      213: -541860041251936856
+    second: 32x32_24StaticGenericProjectiles(320_320)_26
+  - first:
+      213: -1581053645471427470
+    second: 32x32_24StaticGenericProjectiles(320_320)_27
+  - first:
+      213: -4994609651531132712
+    second: 32x32_24StaticGenericProjectiles(320_320)_28
+  - first:
+      213: -5266273540849440963
+    second: 32x32_24StaticGenericProjectiles(320_320)_29
+  - first:
+      213: 1011121046990985332
+    second: 32x32_24StaticGenericProjectiles(320_320)_30
+  - first:
+      213: 8988069612122701883
+    second: 32x32_24StaticGenericProjectiles(320_320)_31
+  - first:
+      213: 4035670960223436832
+    second: 32x32_24StaticGenericProjectiles(320_320)_32
+  - first:
+      213: -676779044271100302
+    second: 32x32_24StaticGenericProjectiles(320_320)_33
+  - first:
+      213: 7790481245546424635
+    second: 32x32_24StaticGenericProjectiles(320_320)_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_0
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1359
+        width: 42
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ef84de401b94900800000000000000
+      internalID: 669260654360198677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_1
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1369
+        width: 72
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41630783d08cdb40800000000000000
+      internalID: 5466385693712539980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_2
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 1459
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07805ea059338b510800000000000000
+      internalID: 1565057585737173104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_3
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1479
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f322eed48f1f6cea0800000000000000
+      internalID: -5852724616959745473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_4
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1469
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cae3c4ecd99efee0800000000000000
+      internalID: -1225372874588296507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_5
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 1389
+        width: 52
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee28548bfdeb4dce0800000000000000
+      internalID: -1381269317617351954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_6
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1459
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2208fba0e08baee90800000000000000
+      internalID: -6995576700717268958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_7
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1429
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3916358bc97e95460800000000000000
+      internalID: 7231065337013428627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_8
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1409
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d5c1f2e855b9120800000000000000
+      internalID: 2421623293805878600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_9
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1419
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d192ba447101610800000000000000
+      internalID: 1589796252158598518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_10
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1429
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9064535a9a0dc9a30800000000000000
+      internalID: 4223479977606465033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_11
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1429
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb5a505e8137fa40800000000000000
+      internalID: 5401840765357415399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_12
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 1399
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68e88d2854ae7920800000000000000
+      internalID: 2990007901248612461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_13
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1099
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e344c71010db25050800000000000000
+      internalID: 5787896283142046782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_14
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1089
+        width: 42
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb31178b8aba8d9c0800000000000000
+      internalID: -3902180335979260994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_15
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1089
+        width: 12
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92532c79d3563b7a0800000000000000
+      internalID: -6362630533330881239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_16
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1089
+        width: 12
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4822c193bb621d50800000000000000
+      internalID: 6706541214096828495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_17
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1089
+        width: 12
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbf033cef759e120800000000000000
+      internalID: 2443581024533281719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_18
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 869
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105a0ac4e74672be0800000000000000
+      internalID: -1502121457090517759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_19
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 769
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d2ea500354cf330800000000000000
+      internalID: 3745945062621457713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_20
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 739
+        width: 52
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4179d23abbc5de7e0800000000000000
+      internalID: -1734628320501459180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_21
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 769
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b067d39faed4c10800000000000000
+      internalID: 2039544562467605311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_22
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 769
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eed9bde44cdb0260800000000000000
+      internalID: 7064982629065023200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_23
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 769
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12902e278338439a0800000000000000
+      internalID: -6254229704041952991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_24
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 769
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa8187dc70ad2100800000000000000
+      internalID: 84900426041887483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_25
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 719
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70a1f122b937aa90800000000000000
+      internalID: -7302804833521524612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_26
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 439
+        width: 92
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a52333d92dea78f0800000000000000
+      internalID: -541860041251936856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_27
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 439
+        width: 92
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274d6d21618fe0ae0800000000000000
+      internalID: -1581053645471427470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_28
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 449
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0dfb80cf49faab0800000000000000
+      internalID: -4994609651531132712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_29
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 399
+        width: 62
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3761a3dd107ae6b0800000000000000
+      internalID: -5266273540849440963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_30
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 409
+        width: 142
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47891de2c39380e00800000000000000
+      internalID: 1011121046990985332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_31
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 109
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b308e0ff0b90cbc70800000000000000
+      internalID: 8988069612122701883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_32
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 79
+        width: 172
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0204a7e3b55910830800000000000000
+      internalID: 4035670960223436832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_33
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 129
+        width: 22
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27eeac28b099b96f0800000000000000
+      internalID: -676779044271100302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32x32_24StaticGenericProjectiles(320_320)_34
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 129
+        width: 12
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b392326ca695d1c60800000000000000
+      internalID: 7790481245546424635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      32x32_24StaticGenericProjectiles(320_320)_0: 669260654360198677
+      32x32_24StaticGenericProjectiles(320_320)_1: 5466385693712539980
+      32x32_24StaticGenericProjectiles(320_320)_10: 4223479977606465033
+      32x32_24StaticGenericProjectiles(320_320)_11: 5401840765357415399
+      32x32_24StaticGenericProjectiles(320_320)_12: 2990007901248612461
+      32x32_24StaticGenericProjectiles(320_320)_13: 5787896283142046782
+      32x32_24StaticGenericProjectiles(320_320)_14: -3902180335979260994
+      32x32_24StaticGenericProjectiles(320_320)_15: -6362630533330881239
+      32x32_24StaticGenericProjectiles(320_320)_16: 6706541214096828495
+      32x32_24StaticGenericProjectiles(320_320)_17: 2443581024533281719
+      32x32_24StaticGenericProjectiles(320_320)_18: -1502121457090517759
+      32x32_24StaticGenericProjectiles(320_320)_19: 3745945062621457713
+      32x32_24StaticGenericProjectiles(320_320)_2: 1565057585737173104
+      32x32_24StaticGenericProjectiles(320_320)_20: -1734628320501459180
+      32x32_24StaticGenericProjectiles(320_320)_21: 2039544562467605311
+      32x32_24StaticGenericProjectiles(320_320)_22: 7064982629065023200
+      32x32_24StaticGenericProjectiles(320_320)_23: -6254229704041952991
+      32x32_24StaticGenericProjectiles(320_320)_24: 84900426041887483
+      32x32_24StaticGenericProjectiles(320_320)_25: -7302804833521524612
+      32x32_24StaticGenericProjectiles(320_320)_26: -541860041251936856
+      32x32_24StaticGenericProjectiles(320_320)_27: -1581053645471427470
+      32x32_24StaticGenericProjectiles(320_320)_28: -4994609651531132712
+      32x32_24StaticGenericProjectiles(320_320)_29: -5266273540849440963
+      32x32_24StaticGenericProjectiles(320_320)_3: -5852724616959745473
+      32x32_24StaticGenericProjectiles(320_320)_30: 1011121046990985332
+      32x32_24StaticGenericProjectiles(320_320)_31: 8988069612122701883
+      32x32_24StaticGenericProjectiles(320_320)_32: 4035670960223436832
+      32x32_24StaticGenericProjectiles(320_320)_33: -676779044271100302
+      32x32_24StaticGenericProjectiles(320_320)_34: 7790481245546424635
+      32x32_24StaticGenericProjectiles(320_320)_4: -1225372874588296507
+      32x32_24StaticGenericProjectiles(320_320)_5: -1381269317617351954
+      32x32_24StaticGenericProjectiles(320_320)_6: -6995576700717268958
+      32x32_24StaticGenericProjectiles(320_320)_7: 7231065337013428627
+      32x32_24StaticGenericProjectiles(320_320)_8: 2421623293805878600
+      32x32_24StaticGenericProjectiles(320_320)_9: 1589796252158598518
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
